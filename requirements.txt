@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama 
+langchain-text-splitters
+faiss-cpu
+pymongo 
+flask 
+python-dotenv
+tqdm 
+boto3 
+pymupdf
+sentence-transformers

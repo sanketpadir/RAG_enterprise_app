@@ -1,0 +1,15 @@
+# Virtual environment
+RAG/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Optional large files
+faiss_index/
